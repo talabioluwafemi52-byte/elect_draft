@@ -1,0 +1,104 @@
+/* 
+   Color Palette:
+   Primary Blue: #0d6efd (Trust/Intelligence)
+   Electric Amber: #ffc107 (Energy/Spark)
+   Dark Background: #111111
+*/
+
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: rgba(17, 17, 17, 0.9);
+    transition: background-color 0.3s ease;
+}
+
+.navbar-brand {
+    color: #ffc107 !important; /* Electric Amber */
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #ffc107 !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    background-color: #111;
+}
+
+/* Custom Button */
+.btn-custom {
+    background-color: #ffc107;
+    color: #000;
+    font-weight: 600;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-custom:hover {
+    background-color: #ffca2c;
+    color: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+}
+
+/* Section Divider */
+.divider {
+    width: 60px;
+    height: 4px;
+    background-color: #ffc107;
+    border-radius: 2px;
+}
+
+/* Service Cards */
+.service-card {
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.icon-box {
+    width: 70px;
+    height: 70px;
+    background-color: rgba(255, 193, 7, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    color: #ffc107;
+}
+
+/* Contact Form */
+.contact-form {
+    border-top: 4px solid #ffc107;
+}
+
+/* Input Focus */
+.form-control:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+}
+
+/* Responsive Image */
+img {
+    max-width: 100%;
+    height: auto;
+}
